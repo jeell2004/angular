@@ -1,0 +1,9 @@
+<p>todolist works!</p>
+<input type="text" [(ngModel)]="task" placeholder="enter task">
+<button (click)="addtask()">add task</button>
+<!-- <h1>{{task}}</h1> -->
+ @for (task of tasklist; track index; let index = $index) {
+  <h1>{{ task }}</h1>
+  <button (click)="deletetask(index)">Delete</button>
+}
+<!-- <div *ngFor="let task of tasklist"><h1>{{task}}</h1></div> -->

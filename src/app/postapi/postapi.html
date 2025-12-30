@@ -1,0 +1,20 @@
+<p>postapi works!</p>
+@for(user of userdata1; track user){
+<h1>{{user.name}} ,{{user.password}},{{user.role}},{{user.id}}</h1>
+<button (click)="deleteuser(user.id)">delete</button>
+<button (click)="getselectdata(user.id)">update</button>
+}
+<form #userform="ngForm" (ngSubmit)="postdata(userform.value)">
+    <input type="text" placeholder="name" name="name" [ngModel]="selecteddata?.name">
+    <br><br>
+    <input type="text" placeholder="password" name="password" [ngModel]="selecteddata?.password">
+    <br><br>
+    <input type="text" placeholder="role" name="role" [ngModel]="selecteddata?.role">
+    <br><br>
+    <input type="text" placeholder="id" name="id" [ngModel]="selecteddata?.id">
+    <br><br>
+
+    <button>submit</button>
+    <br><br>
+    
+</form>

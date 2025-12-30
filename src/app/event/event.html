@@ -1,0 +1,9 @@
+<p>event works!</p>
+<button (click)="event1($event)">click</button>
+<!-- <div (mouseover)></div> -->
+ <input type="text" (input)="input($event)">
+ <h1>this is username : {{displayname}}</h1>
+ <button (click)="showname()">Show name</button>
+
+
+ @for(user of users; track user){<h1>{{user}}</h1>}
